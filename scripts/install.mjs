@@ -5,7 +5,7 @@
  * Usage:
  *   node scripts/install.mjs            # install into the desktop profile
  *   node scripts/install.mjs --remove   # uninstall
- *   DSH_HOME=/tmp/dsh-verify node scripts/install.mjs --profile desktop
+ *   DSH_HOME=/tmp/dsh-alt-home node scripts/install.mjs --profile desktop
  *
  * The script edits only the profile's package.json (dependency + bundle list),
  * runs the official plugin manager for the package install, and leaves a

@@ -75,4 +75,8 @@ node --test tests/          # 引擎 15 + 集成 2 + 前端 11
 - 历史里的旧绝对路径（如 `working-directory/change` 事件、历史文件引用）不改写，它们只是历史。
 - 归属落地依赖 DSH 0.2.2 的内部行为（`attachSession` 校验、`sessionIds` 按 cwd 过滤、注册表冷 header 缓存）；取不到缓存时降级为"重启后由启动分组自愈"。
 
+## 设计长文
+
+为什么这事要动会话日志、冲突到底怎么解、踩了哪些坑：**[docs/ARTICLE.zh.md](docs/ARTICLE.zh.md)**（可直接发公众号/知乎）。验证细节在 [docs/verification.md](docs/verification.md)，接口契约在 [docs/contract.md](docs/contract.md)。
+
 MIT License。

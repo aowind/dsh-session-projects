@@ -1,0 +1,7 @@
+# dsh-session-projects bundle patch.
+# Selected through the profile's `dsh.profile.bundles` list; this patch inserts
+# only the host half. The browser half is discovered from package.json
+# `dsh.client` by @deepseek-ai/dsh-client-modules.
+- insert:
+    - id: session-projects
+      name: "dsh-session-projects"

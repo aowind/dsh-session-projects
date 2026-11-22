@@ -1,0 +1,67 @@
+{
+  "name": "dsh-session-projects",
+  "version": "0.1.0",
+  "description": "Assign existing DSH sessions to projects: cross-project session move, per-session directory migration with conflict-safe file moves, journaled undo, and a batch 'tidy' selection mode in the sidebar.",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.mjs",
+    "client.js",
+    "cordis.patch.yml",
+    "server/",
+    "docs/",
+    "locale/",
+    "tests/",
+    "scripts/",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "dsh": ">=0.2.1-rc.5 <0.3.0",
+    "node": ">=22.19.0"
+  },
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-workspace",
+        "@deepseek-ai/dsh-client-ui-primitives"
+      ]
+    }
+  },
+  "author": "aowind",
+  "homepage": "https://github.com/aowind/dsh-session-projects#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aowind/dsh-session-projects.git"
+  },
+  "bugs": {
+    "url": "https://github.com/aowind/dsh-session-projects/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "session-management",
+    "project",
+    "workspace",
+    "ai-agents"
+  ],
+  "scripts": {
+    "test": "node --test tests/"
+  }
+}
